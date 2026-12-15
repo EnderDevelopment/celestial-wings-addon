@@ -1,0 +1,18 @@
+name: AnimalRaces
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+author: EnderDevelopment
+description: Six permanent animal races with unique abilities, stats and a selection GUI.
+commands:
+  animalraces:
+    description: Open the race menu or manage player races.
+    usage: /animalraces [open|set|clear|list|reload]
+    aliases: [races]
+permissions:
+  animalraces.use:
+    description: Allows opening the race menu.
+    default: true
+  animalraces.admin:
+    description: Allows managing player races.
+    default: op
